@@ -1,0 +1,41 @@
+:root {
+  --ink: #111;
+  --paper: #f4f1ea;
+  --accent: #ff5a1f;
+  --border: 3px solid var(--ink);
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  line-height: 1.5;
+}
+
+header { margin-bottom: 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; }
+.tagline { opacity: .7; margin-top: .5rem; }
+
+.card {
+  background: #fff;
+  border: var(--border);
+  box-shadow: 6px 6px 0 var(--ink);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.card h2 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: .75rem; }
+.highlight { background: var(--accent); }
+#plat-du-jour { font-size: 1.8rem; font-weight: 800; }
+
+ul { padding-left: 1.2rem; }
+
+.team { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+.member { border: var(--border); padding: .75rem; display: flex; flex-direction: column; }
+.member span { font-size: .9rem; opacity: .7; }
+
+footer { font-size: .85rem; opacity: .6; text-align: center; margin-top: 2rem; }
